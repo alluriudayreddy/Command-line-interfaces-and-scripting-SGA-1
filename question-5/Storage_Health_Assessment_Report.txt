@@ -1,0 +1,19 @@
+Storage Health Assessment Report
+
+1. Available Storage Devices:
+The lsblk command identified one primary NVMe storage device (nvme0n1) with a total capacity of 476.9G. It contains multiple partitions including the EFI partition (260M), Microsoft reserved partition (16M), Windows partition (204.8G), Linux partition (233G), and a recovery partition (2G). Several loop devices were also present for installed Snap packages.
+
+2. Mounted File Systems:
+The Linux root file system is mounted on /dev/nvme0n1p5. Additional mounted file systems include /boot/efi, /media/windows, /dev/shm, /run, /run/lock, and /run/user/1000.
+
+3. Disk Usage Statistics:
+The Linux root partition (/dev/nvme0n1p5) has a total capacity of 233G, with 62G used and 159G available, resulting in 28% disk usage. The Windows partition has 205G total space with 104G used.
+
+4. Inode Utilization:
+The Linux root partition has 15,556,608 total inodes, with 892,455 used and 14,664,153 available, resulting in only 6% inode usage. This indicates healthy inode availability.
+
+5. Storage Health Observations:
+The storage system is in good health. Both available disk space and inode availability indicate sufficient capacity for normal operation and future application deployment.
+
+6. Recommendations:
+No immediate storage upgrade is required. Regular monitoring and removal of unused files, along with periodic log cleanup, will help maintain healthy storage utilization over time.
